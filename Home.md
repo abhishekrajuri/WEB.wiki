@@ -17,6 +17,18 @@ right click on the sample.html and run the code
 
 The HTML output is shown in the browser as below image
 ![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(144).png)
+
+Create a GitHub account and Install the GitHub Desktop software.
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(145).png)
+
+Create a new repository as shown in the below image
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(136).png)
+
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(136).png)
+
+
+
+
  
 
 
