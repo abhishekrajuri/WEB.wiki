@@ -26,6 +26,14 @@ Create a new repository as shown in the below image
 
 ![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(137).png)
 
+An image is added to the local directory, commit and push to the cloud as shown in the below image
+
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(148).png)
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(149).png)
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(150).png)
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(151).png)
+
+
 
 
 
