@@ -24,7 +24,7 @@ Create a GitHub account and Install the GitHub Desktop software.
 Create a new repository as shown in the below image
 ![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(136).png)
 
-![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(136).png)
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(137).png)
 
 
 
