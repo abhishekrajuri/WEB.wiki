@@ -33,6 +33,24 @@ An image is added to the local directory, commit and push to the cloud as shown 
 ![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(150).png)
 ![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(151).png)
 
+Create a branch “test” as shown in the below image
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(152).png)
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(153).png)
+
+Made a changes in the html code and pushed to test branch.
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(155).png)
+
+create and pull request and merge to main branch, the code added in the test branch is now seen the main branch.
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(156).png)
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(157).png)
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(158).png)
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(159).png)
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(161).png)
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(162).png)
+
+
+
+
 
 
 
