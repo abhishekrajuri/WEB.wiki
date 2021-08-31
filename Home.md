@@ -48,6 +48,11 @@ create and pull request and merge to main branch, the code added in the test bra
 ![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(161).png)
 ![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(162).png)
 
+Fork(copy) a repository to our account by using fork option.
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(164).png)
+![](https://github.com/abhishekrajuri/WEB-ICP-1/blob/main/Web%20ICP1/documents/Screenshot%20(165).png)
+
+
 
 
 
