@@ -1,5 +1,8 @@
 Welcome to the WEB-ICP-1 wiki!
 
+Videolink:
+https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=aef39196-4ce0-4280-8e18-ad95005148d9
+
 Firstly, Create a JetBrains student account using school email,
           later install the WebStorm software(Licensed version)
 
